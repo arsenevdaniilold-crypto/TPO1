@@ -1,0 +1,9 @@
+C:\Users\pitat\RiderProjects\TestProject1\TestProject1\bin\Debug\TestProject1.dll
+C:\Users\pitat\RiderProjects\TestProject1\TestProject1\bin\Debug\TestProject1.pdb
+C:\Users\pitat\RiderProjects\TestProject1\TestProject1\bin\Debug\nunit.framework.dll
+C:\Users\pitat\RiderProjects\TestProject1\TestProject1\bin\Debug\nunit.framework.xml
+C:\Users\pitat\RiderProjects\TestProject1\TestProject1\obj\Debug\TestProject1.csproj.AssemblyReference.cache
+C:\Users\pitat\RiderProjects\TestProject1\TestProject1\obj\Debug\TestProject1.csproj.CoreCompileInputs.cache
+C:\Users\pitat\RiderProjects\TestProject1\TestProject1\obj\Debug\TestProj.494AA513.Up2Date
+C:\Users\pitat\RiderProjects\TestProject1\TestProject1\obj\Debug\TestProject1.dll
+C:\Users\pitat\RiderProjects\TestProject1\TestProject1\obj\Debug\TestProject1.pdb
